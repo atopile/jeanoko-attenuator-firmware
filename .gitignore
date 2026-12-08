@@ -1,0 +1,6 @@
+firmware/fw.elf
+firmware/fw.bin
+firmware/fw.map
+firmware/tools/*.ttf
+__pycache__/
+*.pyc
